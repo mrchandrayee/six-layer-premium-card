@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070d1b">
+  <title>Six Layer Premium Card</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="brand"><span class="brand-mark">✦</span><span>MOTION / INTERFACE<small>VISUAL SYSTEMS LAB</small></span></div>
+      <span class="header-tag">LAYER STUDY <i></i> 01—06</span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">A SIX-LAYER BUILD</p>
+      <h1>Depth is in<br><em>the details.</em></h1>
+      <p class="intro-copy">A premium card surface, built one layer at a time. Move your pointer over the card to see the light respond to its tilt.</p>
+    </section>
+
+    <section class="showcase">
+      <div class="card-stage" id="cardStage">
+        <div class="card-shadow" aria-hidden="true"></div>
+        <article class="bank-card" id="bankCard" aria-label="Decorative premium payment card">
+          <div class="card-pattern" aria-hidden="true"></div>
+          <div class="card-glare" aria-hidden="true"></div>
+          <div class="card-content">
+            <div class="card-top">
+              <div class="chip" aria-label="Chip"><span></span><span></span><span></span><span></span></div>
+              <svg class="contactless" viewBox="0 0 34 34" aria-label="Contactless symbol"><path d="M8 11c5 4 5 8 0 12M14 7c8 6 8 14 0 20M20 3c11 9 11 19 0 28"/></svg>
+            </div>
+            <div class="card-number"><span>••••</span><span>••••</span><span>••••</span><strong>4821</strong></div>
+            <div class="card-bottom"><span>ALEX MORGAN</span><span class="card-type">SIGNATURE</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="card-meta">
+        <span class="live-dot"></span>
+        <span>LIVE CARD PREVIEW</span>
+        <span class="meta-divider"></span>
+        <span id="tiltStatus">MOVE POINTER TO TILT</span>
+      </div>
+    </section>
+
+    <section class="layers">
+      <div class="layers-heading"><div><p class="eyebrow">THE BUILD ORDER</p><h2>Six layers. <em>One surface.</em></h2></div><span class="layer-count">06 TOTAL</span></div>
+      <div class="layer-list">
+        <article class="layer-row active" data-layer="base">
+          <button class="layer-toggle" aria-label="Toggle base layer" aria-pressed="true"><span class="toggle-dot"></span></button>
+          <div class="layer-index">01</div><div class="layer-info"><h3>The base <b>A deep gradient.</b></h3><p>Three color stops create the card's depth and color foundation.</p></div>
+          <code>3 STOPS</code>
+        </article>
+        <article class="layer-row active" data-layer="pattern">
+          <button class="layer-toggle" aria-label="Toggle pattern layer" aria-pressed="true"><span class="toggle-dot"></span></button>
+          <div class="layer-index">02</div><div class="layer-info"><h3>The pattern <b>Barely there.</b></h3><p>Fine concentric arcs add texture without competing with the content.</p></div>
+          <code>8% OPACITY</code>
+        </article>
+        <article class="layer-row active" data-layer="content">
+          <button class="layer-toggle" aria-label="Toggle content layer" aria-pressed="true"><span class="toggle-dot"></span></button>
+          <div class="layer-index">03</div><div class="layer-info"><h3>The content <b>Only four things.</b></h3><p>Chip, contactless mark, number and cardholder name. Keep one left edge.</p></div>
+          <code>4 ELEMENTS</code>
+        </article>
+        <article class="layer-row active" data-layer="rim">
+          <button class="layer-toggle" aria-label="Toggle rim light layer" aria-pressed="true"><span class="toggle-dot"></span></button>
+          <div class="layer-index">04</div><div class="layer-info"><h3>The rim light <b>A rim of light.</b></h3><p>A thin, subtle outline catches the edge of the card.</p></div>
+          <code>1 PX · 28% WHITE</code>
+        </article>
+        <article class="layer-row active" data-layer="glare">
+          <button class="layer-toggle" aria-label="Toggle glare layer" aria-pressed="true"><span class="toggle-dot"></span></button>
+          <div class="layer-index">05</div><div class="layer-info"><h3>The glare <b>Light that moves.</b></h3><p>A soft white highlight follows the pointer tilt across the surface.</p></div>
+          <code>18% WHITE</code>
+        </article>
+        <article class="layer-row active" data-layer="shadow">
+          <button class="layer-toggle" aria-label="Toggle shadow layer" aria-pressed="true"><span class="toggle-dot"></span></button>
+          <div class="layer-index">06</div><div class="layer-info"><h3>The shadow <b>Two shadows.</b></h3><p>A close contact shadow and a softer, larger lift shadow create separation.</p></div>
+          <code>8 PX + 30 PX</code>
+        </article>
+      </div>
+      <p class="tip"><span>TIP</span> Toggle any layer to see how much it contributes to the final surface.</p>
+    </section>
+
+    <footer><span>INTERACTIVE CSS STUDY</span><span>BUILT LAYER BY LAYER · 2026</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
